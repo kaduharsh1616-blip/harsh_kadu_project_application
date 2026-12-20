@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="card"><h2>Application Form</h2><h3>{{ job.title }} - {{ job.company_name }}</h3><p>Fill in these details. The system will check your CGPA and required skills before allowing resume upload.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button class="btn">Check Eligibility</button></form></div>{% endblock %}

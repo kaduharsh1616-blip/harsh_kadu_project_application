@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="card"><h2>Upload Resume</h2><p>You are eligible for {{ job.title }} at {{ job.company_name }}. Upload your resume in PDF format (maximum 5 MB).</p><form method="post" enctype="multipart/form-data">{% csrf_token %}{{ form.as_p }}<button class="btn">Submit Application</button></form></div>{% endblock %}

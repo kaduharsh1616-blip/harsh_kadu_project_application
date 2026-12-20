@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="card"><h2>Not Eligible</h2><p>You cannot apply for {{ job.title }} at {{ job.company_name }} because:</p><ul>{% for reason in reasons %}<li>{{ reason }}</li>{% endfor %}</ul><a class="btn" href="{% url 'job_detail' job.pk %}">Back to Job</a></div>{% endblock %}
